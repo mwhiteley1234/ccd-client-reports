@@ -1,0 +1,29 @@
+[
+  {
+    "id": "trupro",
+    "enabled": true,
+    "name": "TruPro Window Cleaning",
+    "contactFirstName": "Ryan",
+    "site": "truprowindowcleaning.com",
+    "timezone": "America/New_York",
+
+    "ga4PropertyId": "560798878",
+    "ga4PhoneLocationDimension": "customEvent:location",
+
+    "clarityProjectId": "z3wtyjprtz",
+    "clarityTokenEnv": "CLARITY_TOKEN_TRUPRO",
+
+    "netlifySiteId": "REPLACE_WITH_NETLIFY_SITE_ID",
+    "netlifyFormName": "estimate",
+
+    "reviewTo": ["sosiatynski@gmail.com"],
+    "sendTo": ["Info@truprowindowcleaning.com"],
+    "bcc": ["sol@capitalcitydigital.com"],
+
+    "brand": {
+      "clientLogoUrl": "https://truprowindowcleaning.com/photos/logo.png",
+      "clientColor": "#14365A",
+      "clientColorName": "TruPro navy (confirm hex from src/site.css)"
+    }
+  }
+]

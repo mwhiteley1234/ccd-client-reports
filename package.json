@@ -1,0 +1,13 @@
+{
+  "name": "ccd-client-reports",
+  "private": true,
+  "type": "module",
+  "description": "Capital City Digital weekly client website reports (GA4 + Clarity + Netlify Forms)",
+  "scripts": {
+    "sample": "node scripts/render-sample.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
